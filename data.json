@@ -1,5 +1,25 @@
 [
   {
+    "id": "une-histoire-du-cinema-francais",
+    "category": "expo",
+    "title": "Une histoire du cinéma français. Héritages maghrébins",
+    "creator": "Musée national de l'histoire de l'immigration",
+    "year": 2026,
+    "description": "Au Musée national de l'histoire de l'immigration (Palais de la Porte Dorée), du 30 octobre 2026 au 21 mars 2027. L'exposition retrace soixante ans de cinéma français à travers les cinéastes, actrices et acteurs issus de l'immigration maghrébine.",
+    "image": "images/une-histoire-du-cinema-francais.jpg",
+    "recommended_by": "Paris",
+    "date_added": "2026-11-14",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "cinéma français",
+      "immigration maghrébine",
+      "Paris",
+      "Palais de la Porte Dorée"
+    ],
+    "link": "https://www.histoire-immigration.fr/programmation/expositions/une-histoire-du-cinema-francais"
+  },
+  {
     "id": "frobiaz",
     "category": "site",
     "title": "Frobiaz.com",
