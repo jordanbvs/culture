@@ -20,13 +20,14 @@ Page unique, sans build : `index.html` + `css/style.css` + `js/app.js` lisent `d
 | rating | 1–5, seulement si `découvert`, sinon null |
 | tags | tableau de chaînes |
 | link | URL facultative |
+| prix | facultatif, texte indicatif (dîner, par personne, hors boissons) ; affiché sur la carte (version courte) et le détail |
 
 ## Ajouter / retirer (recommandé : le script, stdlib uniquement)
     python3 add_item.py add --category film --title "Titre" --creator "Réalisateur" --year 2025 \
         --description "Une ou deux phrases." --recommended-by "Léa" \
         --tags "tag1,tag2" --link "https://…" --wiki "en:Titre de la page Wikipédia"
     # image : --wiki "fr:Page" (prend l'image de l'infobox) | --image-url URL | --image-file images/x.jpg
-    # options : --status "en cours" --rating 4 --date 2026-10-11 --id slug-perso
+    # options : --status "en cours" --rating 4 --date 2026-10-11 --id slug-perso --prix "~25–35 €"
     python3 add_item.py list
     python3 add_item.py remove <id>        # retire l'entrée et son image
     python3 add_item.py wipe               # vide data.json et images/ (supprimer le jeu de démo)

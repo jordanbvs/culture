@@ -118,6 +118,8 @@ def cmd_add(a):
         "tags": [t.strip() for t in (a.tags or "").split(",") if t.strip()],
         "link": a.link,
     }
+    if a.prix:
+        item["prix"] = a.prix
     items.append(item)
     save(items)
     print(f"✓ ajouté : {slug} ({image or 'sans image'})")
@@ -161,6 +163,7 @@ def main():
     ad.add_argument("--rating", type=int, choices=[1, 2, 3, 4, 5])
     ad.add_argument("--tags", help="séparés par des virgules")
     ad.add_argument("--link")
+    ad.add_argument("--prix", help="prix indicatif (dîner, par personne, hors boissons)")
     ad.add_argument("--date", help="AAAA-MM-JJ (défaut : aujourd'hui)")
     ad.add_argument("--id", help="slug personnalisé")
     g = ad.add_mutually_exclusive_group()

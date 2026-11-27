@@ -31,6 +31,7 @@
   const stars = (r) => r ? `<span class="stars" aria-label="${r} sur 5">${'★'.repeat(r)}<span>${'★'.repeat(5 - r)}</span></span>` : '';
   const statusClass = (s) => 's-' + norm(s).replace(/\s+/g, '-');
   const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return 'lien'; } };
+  const shortPrix = (s) => String(s ?? '').split('(')[0].trim();
 
   async function load() {
     try {
@@ -82,7 +83,7 @@
     let list = state.items.filter((i) =>
       (state.cat === 'tout' || i.category === state.cat) &&
       (state.status === 'tous' || i.status === state.status) &&
-      (!q || norm([i.title, i.creator, i.recommended_by, i.description, (i.tags || []).join(' '), CATS[i.category]?.one].join(' ')).includes(q)));
+      (!q || norm([i.title, i.creator, i.recommended_by, i.description, i.prix, (i.tags || []).join(' '), CATS[i.category]?.one].join(' ')).includes(q)));
     list.sort(state.sort === 'alpha'
       ? (a, b) => a.title.localeCompare(b.title, 'fr', { sensitivity: 'base' })
       : (a, b) => String(b.date_added).localeCompare(String(a.date_added)));
@@ -104,6 +105,7 @@
           <p class="kicker"><i></i>${cat.one}${i.year ? ` <span>· ${esc(i.year)}</span>` : ''}</p>
           <h2 class="card__title">${typo(i.title)}</h2>
           <p class="card__creator">${typo(i.creator)}</p>
+          ${i.prix ? `<p class="card__prix">${typo(shortPrix(i.prix))}</p>` : ''}
           <p class="card__from"><span>${i.recommended_by ? `Conseillé par <b>${esc(i.recommended_by)}</b>` : ''}</span>${i.rating ? stars(i.rating) : ''}</p>
         </div>
       </a>`;
@@ -155,6 +157,7 @@
         <h2 id="dTitle" class="d__title">${typo(i.title)}</h2>
         <p class="d__creator">${typo(i.creator)}</p>
         <p class="d__desc">${typo(i.description)}</p>
+        ${i.prix ? `<p class="d__prix">${typo(i.prix)}<span>Dîner, par personne, hors boissons</span></p>` : ''}
         <dl class="d__meta">
           ${i.recommended_by ? `<div><dt>Conseillé par</dt><dd>${esc(i.recommended_by)}</dd></div>` : ''}
           <div><dt>Ajouté le</dt><dd>${fmtDate(i.date_added)}</dd></div>
