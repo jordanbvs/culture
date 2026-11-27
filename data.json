@@ -1,7 +1,7 @@
 [
   {
     "id": "tsukizi",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Tsukizi",
     "creator": "Sushi-ya · 6e",
     "year": null,
@@ -24,7 +24,7 @@
   },
   {
     "id": "face-b",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Face B",
     "creator": "Izakaya · 11e",
     "year": null,
@@ -46,7 +46,7 @@
   },
   {
     "id": "wabi",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Wabi",
     "creator": "Nouilles braisées · 13e",
     "year": null,
@@ -68,7 +68,7 @@
   },
   {
     "id": "le-beef-marais",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Le Beef Marais",
     "creator": "Steakhouse · 4e",
     "year": null,
@@ -91,7 +91,7 @@
   },
   {
     "id": "les-malins",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Les Malins",
     "creator": "Bistrot bistronomique · 5e",
     "year": null,
@@ -113,7 +113,7 @@
   },
   {
     "id": "mr-chow",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Mr Chow",
     "creator": "Cuisine hongkongaise · 14e",
     "year": null,
@@ -136,7 +136,7 @@
   },
   {
     "id": "rang",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Rang",
     "creator": "Cuisine indienne · 11e",
     "year": null,
@@ -157,7 +157,7 @@
   },
   {
     "id": "ptit-deux",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "P’tit Deux",
     "creator": "Comptoir de chefs · 11e",
     "year": null,
@@ -179,7 +179,7 @@
   },
   {
     "id": "le-rigodon",
-    "category": "lieu",
+    "category": "restaurant",
     "title": "Le Rigodon",
     "creator": "Cuisine française · 11e",
     "year": null,
