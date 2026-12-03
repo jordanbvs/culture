@@ -511,5 +511,43 @@
       "saga"
     ],
     "link": "https://fr.wikipedia.org/wiki/Kaamelott_:_Deuxi%C3%A8me_Volet,_partie_1"
+  },
+  {
+    "id": "delicatessen",
+    "category": "film",
+    "title": "Delicatessen",
+    "creator": "Jean-Pierre Jeunet et Marc Caro",
+    "year": 1991,
+    "description": "Dans un immeuble délabré au milieu d'un monde à l'abandon, un boucher recrute un nouveau concierge. Comédie noire et baroque de Jean-Pierre Jeunet et Marc Caro, devenue culte.",
+    "image": "images/delicatessen.jpg",
+    "recommended_by": "David",
+    "date_added": "2026-12-03",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "comédie noire",
+      "fantastique",
+      "film français"
+    ],
+    "link": "https://fr.wikipedia.org/wiki/Delicatessen"
+  },
+  {
+    "id": "la-cite-des-enfants-perdus",
+    "category": "film",
+    "title": "La Cité des enfants perdus",
+    "creator": "Jean-Pierre Jeunet et Marc Caro",
+    "year": 1995,
+    "description": "Dans un port brumeux, le savant Krank vole les rêves des enfants pour échapper à sa propre décrépitude. Un acrobate et une petite fille partent les délivrer, dans un conte fantastique signé Jeunet et Caro.",
+    "image": "images/la-cite-des-enfants-perdus.jpg",
+    "recommended_by": "David",
+    "date_added": "2026-12-03",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "fantastique",
+      "science-fiction",
+      "film français"
+    ],
+    "link": "https://fr.wikipedia.org/wiki/La_Cit%C3%A9_des_enfants_perdus"
   }
 ]
