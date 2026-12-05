@@ -549,5 +549,27 @@
       "film français"
     ],
     "link": "https://fr.wikipedia.org/wiki/La_Cit%C3%A9_des_enfants_perdus"
+  },
+  {
+    "id": "mercurey-blanc",
+    "category": "nourriture",
+    "title": "Mercurey blanc",
+    "creator": "Côte chalonnaise",
+    "year": null,
+    "description": "Chardonnay de l'appellation Mercurey, en Côte chalonnaise (Bourgogne). Plus rares que les rouges du village, les blancs sont typiquement amples et minéraux, sur les fruits secs et les fleurs. Le flacon recommandé par Steeve était noté « Bruy blanc » : le producteur ou la cuvée n'a pas pu être identifié avec certitude.",
+    "image": "images/mercurey-blanc.jpg",
+    "recommended_by": "Steeve",
+    "date_added": "2026-12-05",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "vin",
+      "Bourgogne",
+      "Mercurey",
+      "chardonnay",
+      "Côte chalonnaise"
+    ],
+    "link": "https://mercurey.com/appellation-mercurey-vins/",
+    "prix": "~15–35 € la bouteille"
   }
 ]
