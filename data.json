@@ -573,23 +573,22 @@
     "prix": "~15–35 € la bouteille"
   },
   {
-    "id": "life-of-pi",
-    "category": "film",
-    "title": "L'Odyssée de Pi",
-    "creator": "Ang Lee",
-    "year": 2012,
-    "description": "Après le naufrage d'un cargo dans le Pacifique, le jeune Pi Patel dérive sur un canot de sauvetage avec un tigre du Bengale. Adapté du roman de Yann Martel, le film d'Ang Lee a remporté quatre Oscars, dont celui du meilleur réalisateur.",
-    "image": "images/life-of-pi.jpg",
+    "id": "the-life-of-pierre-4",
+    "category": "musique",
+    "title": "The Life of Pi'erre 4",
+    "creator": "Pi'erre Bourne",
+    "year": 2019,
+    "description": "Quatrième volet de la série The Life of Pi'erre et premier album studio du producteur-rappeur américain Pi'erre Bourne, sorti le 21 juin 2019 chez SossHouse et Interscope. Entièrement écrit et produit par lui, ce disque de cloud rap et de trap se reconnaît à sa pochette violette unie.",
+    "image": "images/the-life-of-pierre-4.jpg",
     "recommended_by": "",
     "date_added": "2026-12-07",
     "status": "à découvrir",
     "rating": null,
     "tags": [
-      "aventure",
-      "survie",
-      "adaptation",
-      "tigre"
+      "hip-hop",
+      "trap",
+      "cloud rap"
     ],
-    "link": "https://fr.wikipedia.org/wiki/L%27Odyss%C3%A9e_de_Pi"
+    "link": "https://en.wikipedia.org/wiki/The_Life_of_Pi%27erre_4"
   }
 ]
