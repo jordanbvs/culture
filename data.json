@@ -571,5 +571,25 @@
     ],
     "link": "https://mercurey.com/appellation-mercurey-vins/",
     "prix": "~15–35 € la bouteille"
+  },
+  {
+    "id": "life-of-pi",
+    "category": "film",
+    "title": "L'Odyssée de Pi",
+    "creator": "Ang Lee",
+    "year": 2012,
+    "description": "Après le naufrage d'un cargo dans le Pacifique, le jeune Pi Patel dérive sur un canot de sauvetage avec un tigre du Bengale. Adapté du roman de Yann Martel, le film d'Ang Lee a remporté quatre Oscars, dont celui du meilleur réalisateur.",
+    "image": "images/life-of-pi.jpg",
+    "recommended_by": "",
+    "date_added": "2026-12-07",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "aventure",
+      "survie",
+      "adaptation",
+      "tigre"
+    ],
+    "link": "https://fr.wikipedia.org/wiki/L%27Odyss%C3%A9e_de_Pi"
   }
 ]
