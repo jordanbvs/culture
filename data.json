@@ -590,5 +590,25 @@
       "cloud rap"
     ],
     "link": "https://en.wikipedia.org/wiki/The_Life_of_Pi%27erre_4"
+  },
+  {
+    "id": "la-route-de-la-servitude",
+    "category": "livre",
+    "title": "La Route de la servitude",
+    "creator": "Friedrich Hayek",
+    "year": 1944,
+    "description": "Essai majeur d'économie et de philosophie politique où Hayek met en garde contre les dérives autoritaires de la planification centrale et défend la liberté individuelle.",
+    "image": "images/la-route-de-la-servitude.jpg",
+    "recommended_by": "Ouss",
+    "date_added": "2026-12-30",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "économie",
+      "philosophie politique",
+      "libéralisme",
+      "essai"
+    ],
+    "link": "https://fr.wikipedia.org/wiki/La_Route_de_la_servitude"
   }
 ]
