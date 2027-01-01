@@ -630,5 +630,29 @@
       "années 90"
     ],
     "link": "https://fr.wikipedia.org/wiki/Breakdown_(film,_1997)"
+  },
+  {
+    "id": "kodawari-ramen",
+    "category": "restaurant",
+    "title": "Kodawari Ramen",
+    "creator": "Ramen · 6e & 1er",
+    "year": null,
+    "description": "Ramen du chef Jean-Baptiste Meusnier dans des décors immersifs : Kodawari Yokochō recrée une ruelle de Tokyo, tandis que Kodawari Tsukiji s'inspire du marché aux poissons de Tsukiji, avec des bouillons de poisson. 29 rue Mazarine, 75006 Paris (Yokochō) ; 12 rue Richelieu, 75001 Paris (Tsukiji). Pas de réservation, file d'attente virtuelle le jour même.",
+    "image": "images/kodawari-ramen.jpg",
+    "recommended_by": "Thibault",
+    "date_added": "2027-01-01",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "japonais",
+      "ramen",
+      "nouilles",
+      "6e",
+      "1er",
+      "restaurant",
+      "Paris"
+    ],
+    "link": "https://www.kodawari-ramen.com/",
+    "prix": "~15–30 € (ramen 14,90–19,90 €)"
   }
 ]
