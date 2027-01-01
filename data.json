@@ -610,5 +610,25 @@
       "essai"
     ],
     "link": "https://fr.wikipedia.org/wiki/La_Route_de_la_servitude"
+  },
+  {
+    "id": "breakdown",
+    "category": "film",
+    "title": "Breakdown",
+    "creator": "Jonathan Mostow",
+    "year": 1997,
+    "description": "Un couple tombe en panne en plein désert américain : sa femme accepte l'aide d'un routier pour aller chercher une dépanneuse, puis disparaît sans laisser de trace. Thriller tendu porté par Kurt Russell.",
+    "image": "images/breakdown.jpg",
+    "recommended_by": "Max",
+    "date_added": "2027-01-01",
+    "status": "à découvrir",
+    "rating": null,
+    "tags": [
+      "thriller",
+      "road movie",
+      "Kurt Russell",
+      "années 90"
+    ],
+    "link": "https://fr.wikipedia.org/wiki/Breakdown_(film,_1997)"
   }
 ]
